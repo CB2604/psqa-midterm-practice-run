@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../RectangleTests/RectangleTests.csproj" />
+  <Project Path="psqa-midterm-practice.csproj" />
+</Solution>

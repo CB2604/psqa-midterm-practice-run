@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "psqa-midterm-practice": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
